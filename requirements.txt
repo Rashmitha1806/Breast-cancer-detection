@@ -2,4 +2,4 @@
 Flask
 gunicorn
 numpy
-scikit-learn==X.Y.Z
+scikit-learn==X.Y.Z;
